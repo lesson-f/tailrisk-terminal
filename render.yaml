@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: tailrisk-terminal
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: COINGECKO_API_TIER
+        value: public
+      - key: SOLANA_RPC_URL
+        value: https://api.mainnet-beta.solana.com
+      - key: NODE_ENV
+        value: production
