@@ -3,6 +3,7 @@
 **Solana Long-Tail Liquidity, CLMM LP Stress-Test, Slippage-Aware Backtester & Treasury Exit-Risk Terminal**
 
 - **Live Demo:** https://tailrisk-terminal.netlify.app
+- **Demo Video (2:52):** https://youtu.be/k9_SCGwVDi8
 - **Solana Actions Manifest (Blink):** https://tailrisk-terminal.netlify.app/actions.json
 - **Public Repository:** https://github.com/lesson-f/tailrisk-terminal
 
